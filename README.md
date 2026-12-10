@@ -1,3 +1,5 @@
+![Order Balance: change a paid order, collect or refund the difference](.wordpress-org/banner-1544x500.png)
+
 # Modwell Order Balance for WooCommerce
 
 Collect the difference when a paid WooCommerce order changes, refund overpayments, and absorb small rounding differences.
