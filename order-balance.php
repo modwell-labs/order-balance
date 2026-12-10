@@ -3,7 +3,7 @@
  * Plugin Name: Modwell Order Balance for WooCommerce
  * Plugin URI: https://modwelllabs.com/order-balance/
  * Description: Collect the difference when a paid order changes, refund overpayments, and absorb rounding differences.
- * Version: 0.1.0
+ * Version: 0.1.1
  * Author: Modwell Labs
  * Author URI: https://modwelllabs.com
  * Requires at least: 6.4
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MODWELL_OBAL_VERSION', '0.1.0' );
+define( 'MODWELL_OBAL_VERSION', '0.1.1' );
 define( 'MODWELL_OBAL_FILE', __FILE__ );
 define( 'MODWELL_OBAL_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MODWELL_OBAL_URL', plugin_dir_url( __FILE__ ) );

@@ -5,7 +5,7 @@ Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,7 +36,7 @@ When you edit an order that has already been paid, WooCommerce asks the customer
 * Balance payments are separate orders of their own type, so they stay out of the orders list and of sales reports.
 * The plugin makes no external requests, loads no third-party services and collects no data.
 
-A Pro version is in development: [modwelllabs.com/order-balance](https://modwelllabs.com/order-balance/).
+Order Balance Pro adds payments in parts and custom amounts, automatic reminders, a payments list, one invoice for the whole order and more: [modwelllabs.com/order-balance](https://modwelllabs.com/order-balance/).
 
 == Installation ==
 
@@ -93,6 +93,9 @@ Balance payments use the classic "Pay for order" page, which works with every pa
 6. Settings, grouped by topic, here the rounding of small differences.
 
 == Changelog ==
+
+= 0.1.1 =
+* Updated the information about Order Balance Pro, which is now available.
 
 = 0.1.0 =
 * First release.

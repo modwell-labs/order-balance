@@ -19,7 +19,7 @@ defined( 'ABSPATH' ) || exit;
 
 	<div class="obal-card">
 		<h2><?php esc_html_e( 'Order Balance Pro', 'modwell-order-balance-for-woocommerce' ); ?></h2>
-		<p><?php esc_html_e( 'A Pro version is in development.', 'modwell-order-balance-for-woocommerce' ); ?> <a href="https://modwelllabs.com/order-balance/" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'modwell-order-balance-for-woocommerce' ); ?></a></p>
+		<p><?php esc_html_e( 'Order Balance Pro adds payments in parts, custom amounts, automatic reminders and one invoice for the whole order.', 'modwell-order-balance-for-woocommerce' ); ?> <a href="https://modwelllabs.com/order-balance/" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'modwell-order-balance-for-woocommerce' ); ?></a></p>
 	</div>
 
 	<div class="obal-card">
