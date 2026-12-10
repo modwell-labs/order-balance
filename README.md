@@ -2,6 +2,8 @@
 
 Collect the difference when a paid WooCommerce order changes, refund overpayments, and absorb small rounding differences.
 
+**[Get it free on WordPress.org](https://wordpress.org/plugins/modwell-order-balance-for-woocommerce/)** · [Website](https://modwelllabs.com/order-balance/)
+
 When you edit an order that has already been paid, WooCommerce asks the customer to pay the full order total again. Order Balance tracks what the customer has paid and what the order costs now, and lets you settle the difference with a linked balance payment.
 
 - Balance panel on the order screen: order total, paid, balance due or overpaid.
@@ -11,6 +13,10 @@ When you edit an order that has already been paid, WooCommerce asks the customer
 - Works with High-Performance Order Storage (HPOS) and legacy order storage.
 
 See [readme.txt](readme.txt) for the full description and FAQ.
+
+## Pro
+
+Order Balance Pro adds payments in parts, custom amounts, automatic reminders, a list of all payments, one invoice for the whole order and more: [modwelllabs.com/order-balance](https://modwelllabs.com/order-balance/).
 
 ## Requirements
 
@@ -27,7 +33,7 @@ wp eval-file wp-content/plugins/modwell-order-balance-for-woocommerce/tests/smok
 wp eval-file wp-content/plugins/modwell-order-balance-for-woocommerce/tests/uninstall.php
 ```
 
-`smoke.php` runs the groups in `tests/groups/`, each independent of the others: `core` (balance, payments, refunds, statuses, emails, rounding), `admin` (payment screen, settings, setup wizard), `later` (pay-later payment methods), `fees` (payment method fees, order change fee, tax) `changes` (the order changes again while a payment is waiting) and `compat` (payment plugins and other plugins finding balance payments; checks for a plugin run only when it is active). With no argument it runs all of them. `uninstall.php` deletes the plugin's data and is destructive on the test site.
+`smoke.php` runs the groups in `tests/groups/`, each independent of the others: `core` (balance, payments, refunds, statuses, emails, rounding), `admin` (payment screen, settings, setup wizard), `later` (pay-later payment methods), `fees` (payment method fees, order change fee, tax), `tax` (balance and payments with taxes on), `changes` (the order changes again while a payment is waiting) and `compat` (payment plugins and other plugins finding balance payments; checks for a plugin run only when it is active). With no argument it runs all of them. `uninstall.php` deletes the plugin's data and is destructive on the test site.
 
 Both tests set the plugin to its default settings and put the saved ones back afterwards.
 
